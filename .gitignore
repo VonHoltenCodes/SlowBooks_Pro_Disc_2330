@@ -1,0 +1,22 @@
+__pycache__/
+
+# Build output and downloads: never committed
+/out/
+/build/
+/dist/
+/work/
+/downloads/
+/launcher/build/
+/launcher/*.exe
+/launcher/*.o
+/launcher/*.res
+/disc/out/
+/disc/build/
+/disc/downloads/
+/disc/cache/
+*.iso
+*.iso.sha256
+*.dmg
+*.zip
+.ruff_cache/
+.pytest_cache/
