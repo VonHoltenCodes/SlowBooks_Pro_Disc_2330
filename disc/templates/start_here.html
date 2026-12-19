@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start Here · SlowBooks Pro $version Install Disc</title>
+<style>
+@font-face { font-family: "Yellowtail"; src: url("Guides/assets/fonts/Yellowtail-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Fredoka"; src: url("Guides/assets/fonts/Fredoka.ttf") format("truetype"); font-weight: 300 700; }
+@font-face { font-family: "JetBrains Mono"; src: url("Guides/assets/fonts/JetBrainsMono.ttf") format("truetype"); font-weight: 100 800; }
+:root {
+  --paper: #fbf6ee; --text: #3b2412; --muted: #6b4a2e; --line: #e2cfb4;
+  --berry: #7a2a49; --icing: #f58fb4; --icing-d: #e06a97; --icing-l: #ffe3ee;
+  --dough: #d79a52; --dough-d: #b97a35; --cream: #f6f1e4; --gold: #cc9933;
+  --link: #003366; --focus: #003366; --code-bg: #f4e9d8;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body {
+  margin: 0; color: var(--text); background: var(--paper);
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.2rem; line-height: 1.6; -webkit-text-size-adjust: 100%;
+}
+a { color: var(--link); text-underline-offset: .18em; }
+a:hover { color: var(--berry); }
+a:focus { outline: 3px solid var(--focus); outline-offset: 3px; }
+a:focus:not(:focus-visible) { outline: none; }
+.skip { position: absolute; z-index: 10; left: 1rem; top: -4rem; background: var(--link); color: #fff; padding: .5rem 1rem; font-weight: 700; }
+.skip:focus { top: 1rem; }
+code, .mono { font-family: "JetBrains Mono", Consolas, Menlo, monospace; font-size: .9em; }
+code { background: var(--code-bg); padding: .1em .35em; border-radius: 4px; overflow-wrap: anywhere; }
+pre { background: var(--code-bg); border: 1px solid var(--line); border-left: 4px solid var(--dough); padding: .7rem .9rem; overflow-x: auto; border-radius: 4px; margin: .4rem 0 1rem; }
+pre code { background: none; padding: 0; }
+
+/* The top: pink icing with sprinkles, then its edge running onto the dough */
+header.sign {
+  background: var(--icing) url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><g fill='none' stroke-width='5' stroke-linecap='round'><path d='M55 28L43 36' stroke='%23e6b85c'/><path d='M79 139L65 140' stroke='%23003366'/><path d='M111 92L113 106' stroke='%23f6f1e4'/><path d='M86 21L89 35' stroke='%23ffffff'/><path d='M20 135L6 137' stroke='%23cc3333'/><path d='M154 45L141 51' stroke='%235b9bd5'/><path d='M153 149L140 151' stroke='%23257321'/><path d='M62 97L76 98' stroke='%23e6b85c'/><path d='M30 55L32 69' stroke='%23003366'/><path d='M110 130L116 143' stroke='%23f6f1e4'/><path d='M25 98L14 106' stroke='%23ffffff'/></g></svg>") 0 0 / 160px 160px;
+  padding: 1.8rem 1rem 0;
+}
+.sign-inner { max-width: 60rem; margin: 0 auto; position: relative; }
+.kicker {
+  display: inline-block; margin: 0;
+  font-family: "Fredoka", "Segoe UI", sans-serif; font-weight: 700; font-size: 1rem; letter-spacing: .14em;
+  color: var(--berry); background: var(--cream); padding: .3rem .9rem; border-radius: 999px;
+  box-shadow: 0 2px 0 var(--icing-d);
+}
+h1.script {
+  margin: .8rem 0 .5rem; font-weight: 400;
+  font-family: "Yellowtail", "Brush Script MT", cursive; font-size: clamp(3rem, 10vw, 6rem); line-height: 1.05;
+  color: var(--berry);
+  text-shadow: 0 3px 0 #ffd7e6;
+}
+h1.script .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.lockup {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin: .4rem 0 1rem;
+  background: var(--cream); border-radius: 12px; padding: 1rem 1.4rem;
+  outline: 2px dashed var(--gold); outline-offset: -8px; box-shadow: 3px 4px 0 var(--icing-d);
+}
+.lockup img { width: min(20rem, 70vw); height: auto; }
+.edition { font-family: "Fredoka", "Segoe UI", sans-serif; font-weight: 600; font-size: 1.15rem; line-height: 1.45; margin: 0; color: var(--text); }
+.edition span { color: var(--berry); }
+.drip {
+  height: 34px; margin: 0 -1rem;
+  background: var(--dough) url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='34'><path d='M0 0H120V10C104 10 100 31 84 31S68 15 60 15 46 27 30 27 12 10 0 10Z' fill='%23f58fb4'/></svg>") 0 0 / 120px 34px repeat-x;
+  border-bottom: 10px solid var(--dough);
+  box-shadow: 0 4px 0 var(--dough-d);
+}
+
+main { max-width: 60rem; margin: 0 auto; padding: 1.8rem 1rem 1rem; }
+.intro { font-size: 1.3rem; margin: 0 0 1.6rem; max-width: 44rem; }
+
+.systems { display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 1.4rem 1.1rem; }
+#linux { grid-column: 1 / -1; }
+#linux ol { max-width: 46rem; }
+.system {
+  background: #fff; border: 1px solid var(--line); border-top: 8px solid var(--icing);
+  border-radius: 10px; padding: 1rem 1.2rem 1.1rem; position: relative;
+}
+.system h2 { margin: 0 0 .5rem; font-family: "Fredoka", "Segoe UI", sans-serif; font-weight: 700; font-size: 1.5rem; letter-spacing: .03em; color: var(--berry); }
+.system p { margin: 0 0 .8rem; }
+.system p:last-child { margin-bottom: 0; }
+.system ol { margin: 0 0 .8rem; padding-left: 1.4rem; }
+.system li { margin: .3rem 0; }
+.system .note { color: var(--muted); font-size: 1.02rem; }
+.system.yours { border-color: var(--berry); border-top-color: var(--berry); box-shadow: 0 0 0 3px var(--icing-l), 0 6px 18px rgba(122,42,73,.18); }
+.yours-tag { display: none; }
+.system.yours .yours-tag {
+  display: inline-block; position: absolute; top: -1rem; right: 1rem;
+  background: var(--berry); color: #fff; font-family: "Fredoka", "Segoe UI", sans-serif;
+  font-weight: 700; font-size: .85rem; letter-spacing: .1em; padding: .1rem .7rem; border-radius: 999px;
+}
+.file { font-family: "JetBrains Mono", Consolas, Menlo, monospace; font-size: .92em; color: #24150a; overflow-wrap: anywhere; }
+
+section.more { margin-top: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.4rem 2rem; }
+section.more h2 { font-family: "Fredoka", "Segoe UI", sans-serif; font-weight: 700; font-size: 1.35rem; color: var(--berry); margin: 0 0 .4rem; }
+section.more p, section.more ul { margin: 0 0 .7rem; }
+section.more ul { padding-left: 1.3rem; }
+.net { color: var(--muted); font-size: .8em; white-space: nowrap; }
+
+footer { max-width: 60rem; margin: 1.5rem auto 0; padding: 1.2rem 1rem 2.4rem; border-top: 1px dashed var(--dough-d); color: var(--muted); font-size: 1rem; }
+
+@media (max-width: 34rem) {
+  body { font-size: 1.1rem; }
+  .systems { grid-template-columns: 1fr; }
+  .kicker { font-size: .85rem; }
+}
+@media print {
+  html, body, header.sign, .system, .lockup { background: #fff !important; color: #000 !important; box-shadow: none !important; }
+  .kicker, h1.script, .edition { color: #000 !important; text-shadow: none; box-shadow: none; background: none; }
+  .lockup { outline: none; padding: 0; }
+  .lockup img, .drip, .skip, .yours-tag { display: none !important; }
+  .system { border-color: #000 !important; }
+  .system h2, section.more h2, .file, .note, .net, footer, .edition span { color: #000 !important; }
+  a { color: #000; }
+  code, pre { background: #fff !important; color: #000; border-color: #000; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the instructions</a>
+<header class="sign">
+  <div class="sign-inner">
+    <p class="kicker" aria-hidden="true">THIRTEEN PERIODS TO THE YEAR</p>
+    <h1 class="script">The Baker’s Dozen<span class="sr">: SlowBooks Pro $version install disc</span></h1>
+    <div class="lockup">
+      <img src="Guides/assets/lockup.svg" alt="SlowBooks Pro">
+      <p class="edition">Version $version<br>Install Disc<br><span>$date_long</span></p>
+    </div>
+  </div>
+  <div class="drip" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<p class="intro">SlowBooks Pro is free and source-available accounting that runs on your own computer.
+Everything you need to install version $version is on this disc. Find your system below.</p>
+
+<div class="systems">
+<section class="system" id="windows" aria-labelledby="h-windows">
+  <span class="yours-tag">YOUR SYSTEM</span>
+  <h2 id="h-windows">Windows</h2>
+$windows_body
+</section>
+
+<section class="system" id="macos" aria-labelledby="h-macos">
+  <span class="yours-tag">YOUR SYSTEM</span>
+  <h2 id="h-macos">macOS</h2>
+  <p>Open the <a href="macOS/">macOS</a> folder on this disc and double-click
+  <span class="file">$dmg</span>. Drag SlowBooks Pro to Applications, eject the disk image,
+  then open SlowBooks Pro from Applications.</p>
+  <p>It is signed with an Apple Developer ID and notarized by Apple, and opens with no internet.</p>
+  <p class="note">For Macs with Apple silicon, macOS 15 or newer. Intel Macs: see the
+  <a href="Guides/install.html">Installation Guide</a>.</p>
+</section>
+
+<section class="system" id="linux" aria-labelledby="h-linux">
+  <span class="yours-tag">YOUR SYSTEM</span>
+  <h2 id="h-linux">Linux</h2>
+  <p>On Linux, SlowBooks Pro runs from its source. The <a href="Linux/">Linux</a> folder has
+  the source for version $version, <span class="file">$tarball</span>, and the install guide.</p>
+  <ol>
+    <li>Copy the file off the disc and unpack it:
+<pre><code>tar xzf $tarball
+cd $tardir</code></pre></li>
+    <li>Follow <a href="Guides/install.html#option-2-native-install-linux">Native Install (Linux)</a>
+    in the Installation Guide, skipping its <code>git clone</code> line: the system packages,
+    a PostgreSQL database, a Python virtual environment with
+    <code>pip install -r requirements.txt</code>, then <code>cp .env.example .env</code>
+    and set <code>APP_DEBUG</code>, <code>APP_HOST</code> and
+    <code>PAYROLL_ENCRYPTION_SECRET</code> in it as the guide shows (the app will not start
+    without that secret), then <code>alembic upgrade head</code>, <code>python scripts/seed_database.py</code> and
+    <code>python run.py</code>.</li>
+    <li>Open <span class="file">http://localhost:3001</span> in your browser.</li>
+  </ol>
+  <p class="note">The system packages and Python packages come from the internet; SlowBooks Pro's
+  own source is on the disc. The same guide covers Docker.</p>
+</section>
+</div>
+
+<section class="more" aria-label="More on this disc">
+  <div>
+    <h2>The guides</h2>
+    <p>Every SlowBooks Pro guide is on this disc and opens in your browser with no internet.</p>
+    <ul>
+      <li><a href="Guides/index.html">All the guides</a></li>
+      <li><a href="Guides/install.html">Installation Guide</a></li>
+$extra_guides
+    </ul>
+  </div>
+  <div>
+    <h2>After it is installed</h2>
+    <p>SlowBooks Pro checks for a newer version and tells you when there is one.
+    With the Windows and macOS apps, each company is an ordinary file on your own computer.</p>
+  </div>
+  <div>
+    <h2>What is on the disc</h2>
+    <p>The installers are the released files of SlowBooks Pro $version, copied byte for byte.
+    <span class="file">SHA256SUMS.txt</span> lists a checksum for every file, and
+    <a href="LICENSE.txt">LICENSE.txt</a> is the license.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  SlowBooks Pro $version · Install Disc · $date_long ·
+  <a class="ext" href="https://www.slowbookspro.com">slowbookspro.com</a><span class="net"> (internet)</span>
+</footer>
+
+<script>
+(function () {
+  var ua = (navigator.userAgent || "") + " " + (navigator.platform || "");
+  var id = /Windows|Win32|Win64/i.test(ua) ? "windows"
+         : /Macintosh|Mac OS X|MacIntel/i.test(ua) ? "macos"
+         : /Linux|X11|CrOS/i.test(ua) && !/Android/i.test(ua) ? "linux" : null;
+  if (!id) return;
+  var el = document.getElementById(id);
+  if (el) el.className += " yours";
+})();
+</script>
+</body>
+</html>
