@@ -1,5 +1,13 @@
 <p align="center">
-  <img src="label/print/2-donut-preview-900.png" alt="The disc label, drawn as a donut: golden dough with pink icing and sprinkles, the SlowBooks Pro turtle logo on a cream bakery tag, The Baker's Dozen in white script, Version 2.33.0, Install Disc, slowbookspro.com, and a small stub reading No. with a blank line for a hand-written number. Around the rim: Thirteen periods to the year, baked December 2026; Free and source-available; Windows, macOS, Linux." width="420">
+  <img src="assets/disc-printed.jpg" alt="A photo of a printed disc on a dark surface: the donut label, golden dough with pink icing and sprinkles, the SlowBooks Pro turtle logo on a cream tag, The Baker's Dozen in white script, Version 2.33.0, Install Disc, and the No. line still blank." width="560">
+  <br>
+  <sub>Straight off the printer.</sub>
+</p>
+
+The artwork it was printed from:
+
+<p align="center">
+  <img src="label/print/2-donut-preview-900.png" alt="The disc label, drawn as a donut: golden dough with pink icing and sprinkles, the SlowBooks Pro turtle logo on a cream bakery tag, The Baker's Dozen in white script, Version 2.33.0, Install Disc, slowbookspro.com, and a small stub reading No. with a blank line for a hand-written number. Around the rim: Thirteen periods to the year, baked December 2026; Free and source-available; Windows, macOS, Linux." width="360">
 </p>
 
 <h1 align="center">SlowBooks Pro 2.33.0 · The Install Disc</h1>
@@ -113,7 +121,7 @@ LICENSE.txt  README.txt  SHA256SUMS.txt
 | [`disc/`](disc/) | The disc builder: release files, offline guides, Start Here, the image |
 | [`.github/workflows/`](.github/workflows/) | Checks for every change, and the workflow that signs the launcher and cuts the image |
 | [`docs/`](docs/) | How the launcher's code signing is set up |
-| [`assets/`](assets/) | The logo |
+| [`assets/`](assets/) | The logo, and a photo of a printed disc |
 | [`tools/fonts/`](tools/fonts/) | The fonts, with their licenses |
 
 ## What it installs
