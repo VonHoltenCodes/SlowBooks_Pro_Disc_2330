@@ -45,10 +45,9 @@ Microsoft during the install. Most already have it.)
 | | |
 |---|---|
 | **Ready** | **The label.** Design 2, the donut, "The Baker's Dozen", print-ready in [`label/print/`](label/print/). |
-| **Ported** | **The launcher.** The 2.32.0 disc's launcher, in this label's colors. Builds here, unsigned. In [`launcher/`](launcher/). |
-| **Ported** | **The disc builder.** Takes the 2.33.0 release files byte for byte, checks them against the release's own checksums, and cuts the image. In [`disc/`](disc/). |
-| **For checking only** | **The disc image.** Cut locally with an unsigned launcher. It is for checking, not for burning. |
-| **Not yet** | **A signed launcher and a published image.** Nothing is signed or published yet. |
+| **Ready** | **The launcher.** The 2.32.0 disc's launcher, in this label's colors, signed by the publisher. In [`launcher/`](launcher/). |
+| **Ready** | **The disc builder.** Takes the 2.33.0 release files byte for byte, checks them against the release's own checksums, and cuts the image. In [`disc/`](disc/). |
+| **Ready** | **The disc image.** The first pressing, with the signed launcher, is on the [releases page](https://github.com/VonHoltenCodes/SlowBooks_Pro_Disc_2330/releases): the image, its checksum and the label. |
 
 ## The label
 
