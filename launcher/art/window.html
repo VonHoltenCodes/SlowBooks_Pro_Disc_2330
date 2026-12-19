@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Launcher art</title>
+<!--
+  The launcher's window art. render.py draws this page at 1x and 2x into
+  build/art-1x.png and build/art-2x.png; the launcher shows the one that
+  fits the screen and puts real buttons on the bakery tag at the right.
+
+  Keep in step with src/launcher.c: the page is 760 x 460 (the window's
+  client area in logical pixels), the tag (the board) sits at x 448..728,
+  y 24..404, the buttons go inside it, and the note line lives at
+  x 40..424, y 312..416, which stays plain cream: the launcher writes there
+  in dark brown.
+
+  The look is the disc label's (label/concepts/2-donut.html): pink icing
+  with sprinkles over cream, the logo on a bakery tag, the name in script.
+-->
+<style>
+@font-face { font-family: "Yellowtail"; src: url("../../tools/fonts/Yellowtail-Regular.ttf"); }
+@font-face { font-family: "Fredoka"; src: url("../../tools/fonts/Fredoka.ttf"); font-weight: 300 700; }
+* { margin: 0; box-sizing: border-box; }
+html, body { width: 760px; height: 460px; background: #f6f1e4; overflow: hidden; }
+body { position: relative; font-family: "Fredoka", sans-serif; color: #3b2412; }
+svg.ground { position: absolute; left: 0; top: 0; }
+.kicker {
+  position: absolute; left: 36px; top: 20px;
+  font-weight: 700; font-size: 13px; letter-spacing: 2.2px; color: #7a2a49;
+  background: #f6f1e4; padding: 5px 14px 4px; border-radius: 999px; box-shadow: 0 2px 0 #e06a97;
+}
+.tag {
+  position: absolute; left: 36px; top: 60px; width: 316px; height: 106px;
+  background: #f6f1e4; border-radius: 12px; box-shadow: 4px 5px 0 rgba(224,106,151,.75);
+}
+.tag::after {
+  content: ""; position: absolute; inset: 6px; border: 2px dashed #cc9933; border-radius: 8px;
+}
+.logo { position: absolute; left: 13px; top: 12px; width: 290px; }
+.script {
+  position: absolute; left: 34px; top: 170px;
+  font-family: "Yellowtail"; font-size: 50px; line-height: 1.1; color: #ffffff; white-space: nowrap;
+  -webkit-text-stroke: 5px #7a2a49; paint-order: stroke fill;
+  text-shadow: 0 3px 0 rgba(122,42,73,.35);
+}
+.version {
+  position: absolute; left: 40px; top: 238px;
+  font-size: 19px; font-weight: 700; letter-spacing: 1.2px; color: #7a2a49;
+}
+.version span { color: #ffffff; padding: 0 4px; }
+.board {
+  position: absolute; left: 448px; top: 24px; width: 280px; height: 380px;
+  background: #fffaf2; border: 2px solid #d79a52; border-radius: 14px;
+  box-shadow: 5px 6px 0 rgba(185,122,53,.55);
+}
+.board::after {
+  content: ""; position: absolute; inset: 6px; border: 2px dashed #cc9933; border-radius: 10px;
+}
+.board .head {
+  position: absolute; left: 0; right: 0; top: 18px; text-align: center;
+  font-weight: 700; font-size: 18px; letter-spacing: 4px; color: #7a2a49;
+}
+</style>
+</head>
+<body>
+<svg class="ground" width="760" height="460" viewBox="0 0 760 460">
+  <!-- the dough along the bottom -->
+  <rect x="0" y="436" width="760" height="24" fill="#d79a52"/>
+  <rect x="0" y="436" width="760" height="3" fill="#ecc083"/>
+  <rect x="0" y="456" width="760" height="4" fill="#b97a35"/>
+  <!-- the icing, its shadow, its shine -->
+  <path d="M0 0H760V280.1L760 280.1 L752 282.6 L744 284.7 L736 286.2 L728 287.0 L720 286.8 L712 285.7 L704 283.9 L696 281.5 L688 279.0 L680 276.6 L672 274.6 L664 273.4 L656 273.0 L648 273.5 L640 274.9 L632 276.9 L624 279.4 L616 281.9 L608 284.2 L600 285.9 L592 286.9 L584 286.9 L576 286.1 L568 284.4 L560 282.2 L552 279.7 L544 277.2 L536 275.1 L528 273.7 L520 273.0 L512 273.3 L504 274.4 L496 276.3 L488 278.7 L480 281.2 L472 283.6 L464 285.5 L456 286.7 L448 287.0 L440 286.4 L432 285.0 L424 282.9 L416 280.4 L408 277.9 L400 275.7 L392 274.0 L384 273.1 L376 273.1 L368 274.0 L360 275.7 L352 278.0 L344 280.5 L336 283.0 L328 285.0 L320 286.4 L312 287.0 L304 286.6 L296 285.4 L288 283.5 L280 281.1 L272 278.6 L264 276.2 L256 274.4 L248 273.3 L240 273.0 L232 273.7 L224 275.2 L216 277.3 L208 279.8 L200 282.3 L192 284.5 L184 286.1 L176 286.9 L168 286.8 L160 285.9 L152 284.1 L144 281.8 L136 279.3 L128 276.9 L120 274.8 L112 273.5 L104 273.0 L96 273.4 L88 274.7 L80 276.7 L72 279.1 L64 281.6 L56 283.9 L48 285.7 L40 286.8 L32 287.0 L24 286.2 L16 284.7 L8 282.5 L0 280.0Z" fill="#e06a97" opacity=".55" transform="translate(2,4)"/>
+  <path d="M0 0H760V280.1L760 280.1 L752 282.6 L744 284.7 L736 286.2 L728 287.0 L720 286.8 L712 285.7 L704 283.9 L696 281.5 L688 279.0 L680 276.6 L672 274.6 L664 273.4 L656 273.0 L648 273.5 L640 274.9 L632 276.9 L624 279.4 L616 281.9 L608 284.2 L600 285.9 L592 286.9 L584 286.9 L576 286.1 L568 284.4 L560 282.2 L552 279.7 L544 277.2 L536 275.1 L528 273.7 L520 273.0 L512 273.3 L504 274.4 L496 276.3 L488 278.7 L480 281.2 L472 283.6 L464 285.5 L456 286.7 L448 287.0 L440 286.4 L432 285.0 L424 282.9 L416 280.4 L408 277.9 L400 275.7 L392 274.0 L384 273.1 L376 273.1 L368 274.0 L360 275.7 L352 278.0 L344 280.5 L336 283.0 L328 285.0 L320 286.4 L312 287.0 L304 286.6 L296 285.4 L288 283.5 L280 281.1 L272 278.6 L264 276.2 L256 274.4 L248 273.3 L240 273.0 L232 273.7 L224 275.2 L216 277.3 L208 279.8 L200 282.3 L192 284.5 L184 286.1 L176 286.9 L168 286.8 L160 285.9 L152 284.1 L144 281.8 L136 279.3 L128 276.9 L120 274.8 L112 273.5 L104 273.0 L96 273.4 L88 274.7 L80 276.7 L72 279.1 L64 281.6 L56 283.9 L48 285.7 L40 286.8 L32 287.0 L24 286.2 L16 284.7 L8 282.5 L0 280.0Z" fill="#f58fb4"/>
+  <path d="M30 14 Q120 4 220 10" fill="none" stroke="#ffc3d8" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <!-- sprinkles, in the brand's colors -->
+  <g stroke-width="5" stroke-linecap="round">
+<path d="M372.7 123.1L360.0 126.1" stroke="#cc3333"/>
+<path d="M420.0 40.3L422.7 53.0" stroke="#f6f1e4"/>
+<path d="M22.0 244.3L9.1 245.8" stroke="#ffffff"/>
+<path d="M359.9 65.9L366.7 77.0" stroke="#cc3333"/>
+<path d="M390.4 134.3L402.9 137.7" stroke="#003366"/>
+<path d="M422.8 89.9L423.0 102.9" stroke="#5b9bd5"/>
+<path d="M364.5 94.5L359.9 106.7" stroke="#e6b85c"/>
+<path d="M358.3 158.8L370.9 162.0" stroke="#ffffff"/>
+<path d="M20.1 154.5L7.1 155.5" stroke="#f6f1e4"/>
+<path d="M413.0 75.4L407.2 87.1" stroke="#257321"/>
+<path d="M383.6 23.2L396.1 26.8" stroke="#e6b85c"/>
+<path d="M411.1 19.0L421.5 26.9" stroke="#cc3333"/>
+<path d="M399.3 53.9L387.0 58.1" stroke="#f6f1e4"/>
+<path d="M1.6 206.7L12.3 214.1" stroke="#ffffff"/>
+<path d="M298.0 4.8L286.2 10.4" stroke="#5b9bd5"/>
+<path d="M86.5 3.0L97.8 9.5" stroke="#e6b85c"/>
+<path d="M384.8 91.1L384.1 104.1" stroke="#5b9bd5"/>
+<path d="M436.7 222.2L423.8 224.0" stroke="#cc3333"/>
+<path d="M12.9 47.7L9.5 60.3" stroke="#cc3333"/>
+<path d="M428.6 176.8L438.6 185.2" stroke="#ffffff"/>
+<path d="M420.6 122.8L408.4 127.1" stroke="#ffffff"/>
+<path d="M57.1 3.0L48.9 13.0" stroke="#cc3333"/>
+<path d="M6.4 121.9L8.5 134.8" stroke="#e6b85c"/>
+<path d="M13.2 90.7L26.1 92.6" stroke="#5b9bd5"/>
+<path d="M436.3 261.6L428.0 271.6" stroke="#5b9bd5"/>
+<path d="M381.5 150.4L392.3 157.7" stroke="#257321"/>
+<path d="M428.6 135.9L438.9 143.8" stroke="#ffffff"/>
+<path d="M170.5 0.3L169.9 13.2" stroke="#ffffff"/>
+<path d="M254.9 3.8L266.1 10.3" stroke="#003366"/>
+<path d="M219.6 1.3L219.3 14.3" stroke="#cc3333"/>
+<path d="M425.1 152.8L415.7 161.7" stroke="#e6b85c"/>
+<path d="M13.2 10.3L2.3 17.4" stroke="#cc3333"/>
+<path d="M5.9 265.0L14.6 274.7" stroke="#003366"/>
+<path d="M391.9 73.9L379.4 77.4" stroke="#ffffff"/>
+<path d="M434.4 58.7L427.4 69.7" stroke="#003366"/>
+<path d="M364.3 33.3L374.6 41.3" stroke="#003366"/>
+<path d="M10.5 183.9L9.1 196.8" stroke="#257321"/>
+<path d="M152.0 1.2L148.5 13.7" stroke="#5b9bd5"/>
+<path d="M432.9 111.1L434.5 124.0" stroke="#003366"/>
+<path d="M369.2 9.2L369.3 22.2" stroke="#003366"/>
+<path d="M24.0 31.2L11.0 32.7" stroke="#f6f1e4"/>
+<path d="M424.1 7.1L436.5 11.2" stroke="#257321"/>
+<path d="M433.2 196.7L428.3 208.7" stroke="#cc3333"/>
+<path d="M391.4 114.1L382.6 123.7" stroke="#257321"/>
+<path d="M129.3 1.4L123.5 13.1" stroke="#003366"/>
+<path d="M27.3 0.7L28.3 13.6" stroke="#003366"/>
+<path d="M433.8 239.9L426.1 250.4" stroke="#ffffff"/>
+<path d="M410.5 102.3L397.5 103.4" stroke="#cc3333"/>
+<path d="M328.7 1.0L330.7 13.8" stroke="#cc3333"/>
+<path d="M7.4 69.4L17.7 77.4" stroke="#f6f1e4"/>
+<path d="M411.0 5.9L398.2 8.1" stroke="#003366"/>
+<path d="M13.4 108.1L22.9 117.0" stroke="#003366"/>
+<path d="M18.4 166.8L21.3 179.5" stroke="#f6f1e4"/>
+<path d="M191.1 1.4L196.5 13.2" stroke="#003366"/>
+<path d="M347.5 1.6L352.8 13.4" stroke="#f6f1e4"/>
+<path d="M246.9 6.1L234.3 9.4" stroke="#003366"/>
+<path d="M18.1 219.4L20.9 232.1" stroke="#5b9bd5"/>
+<path d="M439.7 29.5L427.5 34.1" stroke="#e6b85c"/>
+<path d="M409.7 38.3L396.8 39.4" stroke="#5b9bd5"/>
+<path d="M350.4 139.1L362.0 145.0" stroke="#e6b85c"/>
+<path d="M69.4 2.3L75.9 13.5" stroke="#257321"/>
+  </g>
+</svg>
+<p class="kicker">THIRTEEN PERIODS TO THE YEAR</p>
+<div class="tag"><img class="logo" src="../../assets/lockup.svg" alt=""></div>
+<p class="script">The Baker’s Dozen</p>
+<p class="version">VERSION 2.33.0<span>·</span>INSTALL DISC</p>
+<div class="board"><p class="head">PICK ONE</p></div>
+</body>
+</html>
